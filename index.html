@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geevee Labs</title>
+<meta name="description" content="Geevee Labs makes simple, private apps. Home of MoneyPilot, an expense tracker that keeps your data on your phone.">
+<style>
+  :root { --petrol:#0E3B45; --petrol-2:#14525F; --gold:#F6D58E; --ink:#10242A; --muted:#5B6E73; --line:#E3EAEC; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:#F7FAFA; line-height:1.55; }
+  header { background:linear-gradient(160deg,var(--petrol),var(--petrol-2)); color:#fff; padding:72px 24px 80px; text-align:center; }
+  header h1 { margin:0 0 10px; font-size:clamp(34px,6vw,52px); font-weight:800; letter-spacing:-0.02em; }
+  header h1 span { color:var(--gold); }
+  header p { margin:0 auto; max-width:520px; color:#CFE6EA; font-size:18px; }
+  main { max-width:760px; margin:-40px auto 0; padding:0 20px 48px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:20px; padding:28px; box-shadow:0 8px 24px rgba(14,59,69,.08); }
+  .app { display:flex; gap:20px; align-items:flex-start; }
+  .app img { width:72px; height:72px; border-radius:18px; flex:none; }
+  .app h2 { margin:0 0 4px; font-size:24px; }
+  .tag { color:var(--muted); margin:0 0 12px; }
+  ul { margin:0 0 16px; padding-left:20px; }
+  .links a { display:inline-block; margin:4px 14px 0 0; color:var(--petrol-2); font-weight:600; text-decoration:none; }
+  .links a:hover { text-decoration:underline; }
+  footer { text-align:center; color:var(--muted); font-size:14px; padding:0 20px 40px; }
+  footer a { color:inherit; }
+  @media (max-width:520px){ .app { flex-direction:column; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Geevee <span>Labs</span></h1>
+  <p>Simple, private apps for everyday life.</p>
+</header>
+<main>
+  <section class="card app">
+    <img src="moneypilot-icon.png" alt="MoneyPilot icon">
+    <div>
+      <h2>MoneyPilot</h2>
+      <p class="tag">Expense tracker, budgets, loans and net worth. Android.</p>
+      <ul>
+        <li>Know what you can spend today</li>
+        <li>Budgets, loans, goals and investments in one place</li>
+        <li>No account, no sign-up: your data stays on your phone</li>
+      </ul>
+      <div class="links">
+        <a href="https://sites.google.com/view/geeveelabs-moneypilot-privacy">Privacy policy</a>
+        <a href="https://sites.google.com/view/geeveelabs-moneypilot-privacy/delete-your-data">Delete your data</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>
+  Contact: <a href="mailto:geeveelabs@gmail.com">geeveelabs@gmail.com</a>
+</footer>
+</body>
+</html>
